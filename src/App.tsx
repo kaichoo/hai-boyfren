@@ -26,7 +26,7 @@ export default function Page() {
       "YOU KILLED ME YA KNOW",
       ":((((",
       "U hate me",
-      "shibal",
+      "JUSTIN SHI.",
       "Actually you have no choice LOL",
     ];
 
